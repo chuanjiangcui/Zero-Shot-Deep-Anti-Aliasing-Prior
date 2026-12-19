@@ -1,0 +1,18 @@
+[tool.poetry]
+name = "dgibbs-torch"
+version = "0.1.0"
+description = ""
+authors = ["Jaeuk Yi <jvvook@gmail.com>"]
+
+[tool.poetry.dependencies]
+python = ">=3.9,<3.11"
+numpy = "^1.21.2"
+tqdm = "^4.62.2"
+torch = {path = "../wheels/torch-1.9.1%2Bcu111-cp39-cp39-linux_x86_64.whl", platform = "linux"}
+
+[tool.poetry.dev-dependencies]
+pytest = "^5.2"
+
+[build-system]
+requires = ["poetry-core>=1.0.0"]
+build-backend = "poetry.core.masonry.api"
